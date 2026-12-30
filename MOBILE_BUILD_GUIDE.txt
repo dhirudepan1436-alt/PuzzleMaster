@@ -1,0 +1,21 @@
+PUZZLE MASTER — BUILD APK USING ONLY YOUR PHONE
+
+This project includes a GitHub Actions workflow to build a test/debug APK in the cloud.
+You do not need Android Studio on your phone.
+
+1. Sign in or create a free GitHub account at https://github.com using Chrome.
+2. On GitHub, create a new repository. Name it PuzzleMasterAndroid. Keep it Private if you prefer.
+3. Open the new repository, choose Add file > Upload files.
+4. Extract this ZIP on your phone first. Open the extracted PuzzleMasterAndroid folder.
+5. Upload the CONTENTS of PuzzleMasterAndroid (including app, .github, build.gradle, settings.gradle, gradle.properties and README) to the repository root. Make sure the .github/workflows/build-apk.yml file is included. If the GitHub mobile page hides dot-folders, use Chrome menu > Desktop site.
+6. Commit the uploaded files.
+7. Open the repository's Actions tab. If prompted, enable Actions.
+8. Select “Build Puzzle Master APK”, press “Run workflow”, then confirm.
+9. Wait until the workflow shows a green check. Open the completed run and download the “Puzzle-Master-debug-APK” artifact. GitHub may download it as a ZIP; extract it to get app-debug.apk.
+10. Open app-debug.apk on your phone and allow installation from that browser/file manager if Android asks. Only install your own build.
+
+IMPORTANT:
+- This creates a DEBUG APK for testing, not a Play Store-ready signed release.
+- The current AdMob IDs are Google's TEST IDs. They do not earn money. Do not publish with test IDs.
+- For Play Store release, you still need your own AdMob app/ad-unit IDs, privacy policy and a signed Android App Bundle (AAB), plus Play Console registration/testing/review.
+- Keep your GitHub repository private if you do not want the source code public. Do not upload passwords, signing keys or private credentials.
